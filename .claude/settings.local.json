@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__plugin_telegram_telegram__reply"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "filesystem",
+    "tavily",
+    "context7",
+    "playwright"
+  ]
+}
