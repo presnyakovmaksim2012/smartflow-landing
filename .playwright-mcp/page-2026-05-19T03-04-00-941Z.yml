@@ -1,0 +1,180 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - generic [ref=e3]:
+      - link "SmartFlow" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: SmartFlow
+      - generic [ref=e7]:
+        - link "Как работает" [ref=e8] [cursor=pointer]:
+          - /url: "#how-it-works"
+        - link "Демо" [ref=e9] [cursor=pointer]:
+          - /url: "#demo"
+        - link "Цены" [ref=e10] [cursor=pointer]:
+          - /url: "#pricing"
+      - link "Попробовать" [ref=e11] [cursor=pointer]:
+        - /url: "#waitlist"
+        - generic [ref=e12]: Попробовать
+  - main [ref=e13]:
+    - generic [ref=e15]:
+      - generic [ref=e16]:
+        - generic [ref=e17]: Визуальный фидбек для веб-разработчиков
+        - heading "Клиент кликает. Ты исправляешь." [level=1] [ref=e19]
+        - paragraph [ref=e20]: Больше никаких скриншотов с красными стрелками в WhatsApp. Клиент оставляет комментарий прямо на сайте — одним кликом.
+        - generic [ref=e21]:
+          - link "Смотреть демо ↓" [ref=e22] [cursor=pointer]:
+            - /url: "#demo"
+            - generic [ref=e23]: Смотреть демо ↓
+          - link "Как это работает →" [ref=e24] [cursor=pointer]:
+            - /url: "#how-it-works"
+            - generic [ref=e25]: Как это работает →
+        - generic [ref=e26]:
+          - generic [ref=e27]: ✓ Без регистрации клиенту
+          - generic [ref=e28]: ✓ 1 строка JS
+          - generic [ref=e29]: ✓ Бесплатно в beta
+      - generic [ref=e30]:
+        - img "Разработчик за тёмным монитором" [ref=e32]
+        - generic [ref=e33]:
+          - generic [ref=e34]: Правок сегодня
+          - generic [ref=e35]: 12 ✓ все закрыты
+        - generic [ref=e36]:
+          - generic [ref=e37]: Время на приёмку
+          - generic [ref=e38]: −80%
+    - generic [ref=e40]:
+      - generic [ref=e41]:
+        - paragraph [ref=e42]: Узнаёшь себя?
+        - heading "Приёмка сайта — это боль" [level=2] [ref=e43]
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - generic [ref=e46]: 📸
+          - heading "Скриншот с красной стрелкой" [level=3] [ref=e47]
+          - paragraph [ref=e48]: «Вот тут чуть левее» — в WhatsApp, без точных координат, без контекста браузера.
+        - generic [ref=e49]:
+          - generic [ref=e50]: 📄
+          - heading "40 правок в Google Doc" [level=3] [ref=e51]
+          - paragraph [ref=e52]: Пронумерованный список без привязки к элементам. Угадывать где именно — твоя работа.
+        - generic [ref=e53]:
+          - generic [ref=e54]: 🎥
+          - heading "Видео на 5 минут" [level=3] [ref=e55]
+          - paragraph [ref=e56]: Клиент записал Loom. 4 минуты общих слов, 30 секунд по делу. Смотришь трижды.
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - paragraph [ref=e60]: Как это работает
+        - heading "Три шага до первого фидбека" [level=2] [ref=e61]
+      - generic [ref=e64]:
+        - generic [ref=e65]:
+          - generic [ref=e67]: "01"
+          - heading "Вставь 1 строку JS" [level=3] [ref=e68]
+          - paragraph [ref=e69]: Добавь скрипт на staging-версию сайта. Появляется плавающая кнопка «Оставить комментарий».
+          - code [ref=e71]:
+            - generic [ref=e72]: <script src="https://cdn.smartflow.dev/feedback.js"
+            - generic [ref=e73]: data-project="YOUR_PROJECT_ID">
+            - generic [ref=e74]: </script>
+        - generic [ref=e75]:
+          - generic [ref=e77]: "02"
+          - heading "Клиент кликает и комментирует" [level=3] [ref=e78]
+          - paragraph [ref=e79]: Никакой регистрации. Клиент кликает на любой элемент — пишет что хочет изменить. Система сохраняет координаты, браузер и ОС.
+        - generic [ref=e80]:
+          - generic [ref=e82]: "03"
+          - heading "Исправил → клиент видит" [level=3] [ref=e83]
+          - paragraph [ref=e84]: Ты нажимаешь «Resolved» в дашборде. Пин становится зелёным. Клиент получает уведомление автоматически.
+    - generic [ref=e86]:
+      - generic [ref=e87]:
+        - paragraph [ref=e88]: Интерактивное демо
+        - heading "Попробуй сам" [level=2] [ref=e89]
+        - paragraph [ref=e90]: Нажми на пин чтобы увидеть комментарий клиента
+      - generic [ref=e91]:
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - generic [ref=e98]: staging.acmeco.ru
+            - generic [ref=e101]: SmartFlow активен
+          - generic [ref=e102]:
+            - generic [ref=e103]:
+              - generic [ref=e104]: AcmeCo
+              - generic [ref=e105]:
+                - generic [ref=e106]: О нас
+                - generic [ref=e107]: Услуги
+                - generic [ref=e108] [cursor=pointer]: Контакты
+            - generic [ref=e109]:
+              - heading "Делаем бизнес лучше" [level=3] [ref=e110]
+              - paragraph [ref=e111]: Консалтинг и стратегия для роста вашей компании
+              - button "Начать сотрудничество" [ref=e112] [cursor=pointer]
+            - generic [ref=e114] [cursor=pointer]: ✓
+            - generic [ref=e116] [cursor=pointer]: "2"
+        - generic [ref=e117]:
+          - generic [ref=e118]:
+            - heading "AcmeCo — дашборд разработчика" [level=4] [ref=e119]
+            - generic [ref=e120]:
+              - generic [ref=e121]: 1 открытых
+              - generic [ref=e203]: 1 исправлено
+          - generic [ref=e122]:
+            - generic [ref=e125]:
+              - paragraph [ref=e126]: Пункт «Контакты» в меню не работает — при клике ничего не происходит
+              - paragraph [ref=e127]: Safari / iPhone 15 · ✓ Исправлено
+            - generic [ref=e129]:
+              - generic [ref=e131]:
+                - paragraph [ref=e132]: Кнопку «Начать сотрудничество» сделайте зелёной, а не синей
+                - paragraph [ref=e133]: Chrome / Windows
+              - button "Resolve" [ref=e134] [cursor=pointer]
+    - generic [ref=e136]:
+      - generic [ref=e137]:
+        - paragraph [ref=e138]: Сравнение
+        - heading "Почему SmartFlow" [level=2] [ref=e139]
+      - table [ref=e141]:
+        - rowgroup [ref=e142]:
+          - row "Функция SmartFlow Markup.io BugHerd" [ref=e143]:
+            - columnheader "Функция" [ref=e144]
+            - columnheader "SmartFlow" [ref=e145]:
+              - generic [ref=e146]: SmartFlow
+            - columnheader "Markup.io" [ref=e148]
+            - columnheader "BugHerd" [ref=e149]
+        - rowgroup [ref=e150]:
+          - row "Цена Бесплатно (beta) $14 / мес $39 / мес" [ref=e151]:
+            - cell "Цена" [ref=e152]
+            - cell "Бесплатно (beta)" [ref=e153]
+            - cell "$14 / мес" [ref=e154]
+            - cell "$39 / мес" [ref=e155]
+          - row "Русский язык ✓ ✗ ✗" [ref=e156]:
+            - cell "Русский язык" [ref=e157]
+            - cell "✓" [ref=e158]
+            - cell "✗" [ref=e159]
+            - cell "✗" [ref=e160]
+          - row "Клиенту без регистрации ✓ ✗ ✗" [ref=e161]:
+            - cell "Клиенту без регистрации" [ref=e162]
+            - cell "✓" [ref=e163]
+            - cell "✗" [ref=e164]
+            - cell "✗" [ref=e165]
+          - row "Установка за 1 минуту ✓ ✓ ✗" [ref=e166]:
+            - cell "Установка за 1 минуту" [ref=e167]
+            - cell "✓" [ref=e168]
+            - cell "✓" [ref=e169]
+            - cell "✗" [ref=e170]
+          - row "Автоматический скриншот ✓ ✓ ✓" [ref=e171]:
+            - cell "Автоматический скриншот" [ref=e172]
+            - cell "✓" [ref=e173]
+            - cell "✓" [ref=e174]
+            - cell "✓" [ref=e175]
+          - row "Статус «Исправлено» ✓ ✓ ✓" [ref=e176]:
+            - cell "Статус «Исправлено»" [ref=e177]
+            - cell "✓" [ref=e178]
+            - cell "✓" [ref=e179]
+            - cell "✓" [ref=e180]
+    - generic [ref=e184]:
+      - generic [ref=e185]: Early Access
+      - heading "Попробуй первым" [level=2] [ref=e186]
+      - paragraph [ref=e187]: Присоединяйся к waitlist — напишем когда откроем доступ.
+      - generic [ref=e188]:
+        - textbox "твой@email.com" [ref=e189]
+        - button "Получить доступ" [ref=e190] [cursor=pointer]
+      - paragraph [ref=e191]: Без спама. Только важные обновления.
+  - contentinfo [ref=e192]:
+    - generic [ref=e193]:
+      - generic [ref=e196]: SmartFlow
+      - generic [ref=e197]:
+        - link "Как работает" [ref=e198] [cursor=pointer]:
+          - /url: "#how-it-works"
+        - link "Демо" [ref=e199] [cursor=pointer]:
+          - /url: "#demo"
+        - link "Контакты" [ref=e200] [cursor=pointer]:
+          - /url: mailto:hello@smartflow.dev
+      - paragraph [ref=e201]: © 2026 SmartFlow. Сделано с ♥
+  - alert [ref=e202]
